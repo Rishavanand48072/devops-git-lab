@@ -6,3 +6,4 @@
 
 This repository is used to practise Git.
 
+Added through a pull request.
